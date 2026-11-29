@@ -15,7 +15,10 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# --- 环境 ---
+# Jupyter
+.ipynb_checkpoints/
+
+# 环境
 .env
 .venv/
 venv/
