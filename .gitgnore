@@ -21,7 +21,6 @@ __pycache__/
 .env
 .venv/
 venv/
-env/
 
 # 编辑器
 .vscode/
