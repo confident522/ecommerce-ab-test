@@ -21,7 +21,7 @@ __pycache__/
 venv/
 env/
 
-# --- 编辑器 ---
+# 编辑器
 .vscode/
 .idea/
 .DS_Store
