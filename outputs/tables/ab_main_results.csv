@@ -1,4 +1,0 @@
-contrast,est_a,est_b,diff,ci_lo,ci_hi,p_raw,p_holm,reject_holm,解读
-Cold vs Heat,0.1808,0.1517,2.9096,2.106,3.7271,0.0005,0.0015,True,Cold 优于 Heat
-Cold vs Vibrant,0.1808,0.1213,5.946,5.211,6.6864,0.0005,0.0015,True,Cold 优于 Vibrant
-Heat vs Vibrant,0.1517,0.1213,3.0364,2.3,3.7959,0.0005,0.0015,True,Heat 优于 Vibrant
