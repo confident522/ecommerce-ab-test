@@ -1,0 +1,6 @@
+covariate,chi2,dof,p_value,cramers_v,small_cells,balanced
+traffic_source,16.3843,6,0.0118,0.0165,0/12,× 显著
+device_type,1.363,4,0.8506,0.0048,0/9,√ 均衡
+demographic_age_group,3.8511,4,0.4265,0.008,0/9,√ 均衡
+coupon_applied,30.4306,2,0.0,0.0318,0/6,× 显著
+demographic_gender,1.6668,4,0.7967,0.0053,0/9,√ 均衡

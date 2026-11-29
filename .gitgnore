@@ -1,0 +1,34 @@
+# --- 数据---
+data/raw/
+data/processed/
+*.parquet
+*.csv
+*.xlsx
+
+# --- 输出---
+outputs/figures/
+outputs/tables/
+*.png
+*.svg
+
+# --- Jupyter 缓存 ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- Python 缓存 ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- 环境 ---
+.env
+.venv/
+venv/
+env/
+
+# --- 编辑器 ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
