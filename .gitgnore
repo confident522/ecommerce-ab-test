@@ -4,9 +4,8 @@ data/
 *.csv
 *.xlsx
 
-# --- 输出---
-outputs/figures/
-outputs/tables/
+# 输出
+outputs/
 *.png
 *.svg
 
