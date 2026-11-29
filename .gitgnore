@@ -1,6 +1,5 @@
-# --- 数据---
-data/raw/
-data/processed/
+# 数据
+data/
 *.parquet
 *.csv
 *.xlsx
